@@ -6,11 +6,34 @@
         "theme": "highlight"
     },
     "releaseNotes": [
+        "Fixed an issue affecting the profile section",
+        "Added option of delete all & multi select in transactions",
+        "Fixed keypad issue in some places",
         "Optimised app performance",
         "Fixed minor bugs"
     ],
     "minSupportedVersion": "1.0.0",
     "releaseDate": "2025-12-11",
     "forceUpdate": false,
-    "critical": true
+    "critical": true,
+    "ios": {
+        "version": "1.0.1",
+        "releaseNotes": [
+            "Fixed an issue affecting the profile section",
+            "Added option of delete all & multi select in transactions",
+            "Fixed keypad issue in some places",
+            "Optimised app performance",
+            "Fixed minor bugs"
+        ],
+        "critical": true
+    },
+    "android": {
+        "version": "1.0.1",
+        "releaseNotes": [
+            "Initial Android release with all features",
+            "Full subscription support",
+            "Ads integration"
+        ],
+        "critical": false
+    }
 }
